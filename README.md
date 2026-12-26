@@ -15,5 +15,4 @@ I'm a U.S. Marine Corps veteran and Computer Science student at UMGC (3.8 GPA, g
 - [Honor Society Checker](https://github.com/zackchg-cloud/honor-society-checker) — Java inheritance/polymorphism with file input
 - [Player Stats Analyzer](https://github.com/zackchg-cloud/player-stats-analyzer) — immutable value classes and composition in Java
 - [Python Foundations](https://github.com/zackchg-cloud/python-foundations) — early menu-driven Python console programs
-
-An inventory tracker tying my Marine inventory experience to software is next.
+- [Inventory Tracker](https://github.com/zackchg-cloud/inventory-tracker) — Python small-business inventory system; low-stock reports, JSON persistence
